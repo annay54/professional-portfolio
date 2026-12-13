@@ -24,3 +24,31 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.cursive {
+  font-family: "Brush Script MT", cursive;
+}
+
+h1 {
+  font-family: "Verdana", system-ui, sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+h2 {
+  font-family: "Verdana", system-ui, sans-serif;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+h3 {
+  font-family: "Verdana", system-ui, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+p, span, label {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 1.1rem;
+  font-weight: 400;
+}

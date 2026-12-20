@@ -1,7 +1,8 @@
 
 export default function Home() {
   return (
-    <div className="w-full h-fit min-h-screen flex flex-col gap-8 px-8 py-12 bg-yellow-200">
+    // minimum height for nav bar is 3.5rem based on tailwind css 'min-h-14'
+    <div className="w-full h-fit min-h-[calc(100svh-3.5rem)] flex flex-col gap-8 px-8 py-12 bg-yellow-200">
       <h2>Welcome to my Professional Portfolio!</h2>
       <p>
         To whom it may concern,

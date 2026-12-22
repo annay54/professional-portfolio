@@ -11,7 +11,8 @@
 
 .tooltiptext {
   visibility: hidden;
-  background-color: #555;
+  background-color: #86A39C;
+  border: 2px solid #4f796f;
   color: #fff;
   width: 170px;
   text-align: center;
@@ -20,7 +21,7 @@
   position: absolute;
   z-index: 1;
   bottom: 100%;
-  left: 45%;
+  left: 50%;
   margin-left: -65px; /* Use half of the width (130/2 = 65), to center the tooltip */
   opacity: 0;
   transition: opacity 0.3s;

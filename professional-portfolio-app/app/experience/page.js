@@ -6,7 +6,7 @@ import "./style.css"
 export default function Experience() {
   const [popUpContent, setPopUpContent] = React.useState("")
   const [popUpIndex, setPopUpIndex] = React.useState(0)
-  const [closePopUp, setClosePopUp] = React.useState(true)
+  const [closePopUp, setClosePopUp] = React.useState(false)
 
   const timeline = ["Code Ninjas Coding Instructor", "Code Ninjas Summer Camp Instructor", "Code Ninjas FIRST LEGO Robotics Coach", 
     "BEd Practicum Block 1", "BEd Practicum Block 2", "Student Experiential Education Placement @ Innovation Hub", 
@@ -21,20 +21,23 @@ export default function Experience() {
     return res.text();
   }
   useEffect(() => {
-    getTextFile("book1.txt").then((res) => {
+    getTextFile(`book${popUpIndex + 1}.txt`).then((res) => {
       setPopUpContent(res)
     })
   }, [popUpIndex]);
 
   const PopUp = ({ index }) => (
-    <div className={`bg-primary border-2 w-3/4  lg:w-1/2 h-2/3 absolute z-2 flex flex-row-reverse items-start p-5 ${closePopUp ? "invisible" : "visible"}`}>
-      <span className="material-symbols-outlined w-fit h-fit cursor-pointer" onClick={() => setClosePopUp(true)}>close</span>
-      <div className="w-full h-full">
-        {/* Content */}
-        <h3 className="!font-extrabold">{timeline[index]}</h3>
-        <p className="bg-amber-50 max-h-10/12 overflow-y-auto mt-3 whitespace-pre-wrap">{popUpContent}</p>
+    <>
+    {!closePopUp && (
+      <div className={`bg-primary border-2 w-3/4  lg:w-1/2 h-2/3 absolute z-2 flex flex-row-reverse items-start p-5  ${closePopUp ? "" : "animate-fadein"}`}>
+        <span className="material-symbols-outlined w-fit h-fit cursor-pointer" onClick={() => setClosePopUp(true)}>close</span>
+        <div className="w-full h-full">
+          {/* Content */}
+          <h3 className="!font-extrabold">{timeline[index]}</h3>
+          <p className="bg-amber-50 max-h-10/12 overflow-y-auto mt-3 whitespace-pre-wrap">{popUpContent}</p>
+        </div>
       </div>
-    </div>
+    )}</>
   );
 
   return (

@@ -20,21 +20,26 @@ export default function Experience() {
     }
     return res.text();
   }
+
   useEffect(() => {
     getTextFile(`book${popUpIndex + 1}.txt`).then((res) => {
       setPopUpContent(res)
     })
   }, [popUpIndex]);
 
+  useEffect(() => {
+
+  })
+
   const PopUp = ({ index }) => (
     <>
     {!closePopUp && (
-      <div className={`bg-primary border-2 w-3/4  lg:w-1/2 h-2/3 absolute z-2 flex flex-row-reverse items-start p-5  ${closePopUp ? "" : "animate-fadein"}`}>
-        <span className="material-symbols-outlined w-fit h-fit cursor-pointer" onClick={() => setClosePopUp(true)}>close</span>
+      <div className={`bg-[#4f8276] text-amber-50 border-[#2f544b] border-2 w-3/4  lg:w-1/2 h-2/3 absolute z-2 flex flex-row-reverse items-start p-5  ${closePopUp ? "" : "animate-fadein"}`}>
+        <span className="material-symbols-outlined w-fit h-fit cursor-pointer text-[#2f544b]" onClick={() => setClosePopUp(true)}>close</span>
         <div className="w-full h-full">
           {/* Content */}
           <h3 className="!font-extrabold">{timeline[index]}</h3>
-          <p className="max-h-10/12 overflow-y-auto mt-3 whitespace-pre-wrap">{popUpContent}</p>
+          <p className="max-h-10/12 overflow-y-auto scrollbar-thin scrollbar-thumb-[#2f544b] absolute pr-2 mr-3 mt-3 whitespace-pre-wrap">{popUpContent}</p>
         </div>
       </div>
     )}</>
@@ -46,6 +51,9 @@ export default function Experience() {
       {/* CSS link to Google font icon for close icon in PopUp component */}
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=close" />
       
+      {/* <div className="bg-primary border-2 w-3/4  lg:w-1/2 h-2/3 absolute z-2 flex flex-row-reverse items-start p-5 animate-fadein">
+
+      </div> */}
       <PopUp index={popUpIndex}></PopUp>
       <div className="self-center w-[1000px] h-[400px] mt-20 pb-20 px-40 bg-cover bg-bottom bg-no-repeat bg-[url(/shelf.png)] flex flex-nowrap">
         {timeline.map((experience, index) => (

@@ -6,9 +6,9 @@ import "./style.css"
 export default function Experience() {
   const [popUpContent, setPopUpContent] = React.useState("")
   const [popUpIndex, setPopUpIndex] = React.useState(0)
-  const [closePopUp, setClosePopUp] = React.useState(false)
+  const [closePopUp, setClosePopUp] = React.useState(true)
 
-  const timeline = ["Code Ninjas Coding Instructor", "Code Ninjas Summer Camp Instructor", "Code Ninjas FIRST LEGO Robotics Coach", 
+  const timeline = ["Coding Instructor", "Lead Summer Camp Instructor", "FIRST LEGO Robotics Coach", 
     "BEd Practicum Block 1", "BEd Practicum Block 2", "Student Experiential Education Placement @ Innovation Hub", 
     "Japan International Alternative Placement", "BEd Practicum Block 3", "BEd Practicum Block 4"
   ]
@@ -34,7 +34,7 @@ export default function Experience() {
         <div className="w-full h-full">
           {/* Content */}
           <h3 className="!font-extrabold">{timeline[index]}</h3>
-          <p className="bg-amber-50 max-h-10/12 overflow-y-auto mt-3 whitespace-pre-wrap">{popUpContent}</p>
+          <p className="max-h-10/12 overflow-y-auto mt-3 whitespace-pre-wrap">{popUpContent}</p>
         </div>
       </div>
     )}</>

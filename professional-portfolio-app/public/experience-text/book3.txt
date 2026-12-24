@@ -1,25 +1,12 @@
-book1 asdlakd
-sdklflskdf
+Duration: September 2025 - November 2025
+Location: Code Ninjas, Toronto
 
+For the FIRST LEGO League (FLL) Challenge 2025-26 season, I worked as one of the coaches in a team of students ages 9-14, guiding the team in planning, designing, programming and testing LEGO robots using the LEGO SPIKE Prime set. 
 
+To prevent the team from feeling stressed and pressured to win first place in the tournament, I prioritized in making the lessons and sessions fun and split the project into smaller manageable activities and tasks. I utilized the official FLL Season materials (e.g., student's engineering notebook and coach's team meeting guide) to create weekly schedules and lesson plans to ensure the students create an innovation project, build their robots, and code their robot run before the tournament date.
 
-book1 asdlakd
-sdklflskdf
+I led the team in identifying their innovation project problem statement, designing a project plan and solution, creating a solution, and share their solution through a presentation. Through a voting system, the team decided an archaeological problem (climate change cause flooding in archaeological sites, destroying artifacts and information about past human cultures) and solution (using specially designed shelters to protect archaeological sites). Using a mind map, the team brainstormed the features of their special shelter, such as considering the material of the shelter and how this shelter can prevent water from entering archaeological sites. 
 
+For the robot run portion of the competition, I designed the sessions using the iterative engineering design process. First, I supervised the team as they grouping the missions by similar mechanism. This helped the team use the same robot components to complete as many missions as possible. Then, the team designed, built, coded, and tested the robot component. Through trial and error, the team continuously modified their robot build and code until they successfully completed the missions.
 
-book1 asdlakd
-sdklflskdf
-
-
-
-book1 asdlakd
-sdklflskdf
-
-
-
-book1 asdlakd
-sdklflskdf
-
-
-book1 asdlakd
-sdklflskdf
+The team encountered several challenges while designing and coding the robot to complete mission models, such as the robot inconsistently completing a mission. I encouraged them to persevere by providing hints on how to overcome such challenges and encouraging them to try different designs and coding approaches, even if the approach fails. Thus, the students successfully completed their robot run and preparations for their presentations, and they were in the top 10 in the Code Ninjas practice tournament and in the top 20 in the FLL Challenge Qualifying Tournament.

@@ -1,3 +1,12 @@
 Duration: June 2025 - September 2026
+Location: Code Ninjas, Toronto
 
-For over a year, I worked as a Coding Instructor at Code Ninjas. I taught game development, coding, and programming concepts to elementary, middle school, and high school students in Microsoft MakeCode Arcade (block-based and JavaScript) and Unity (C#). I provided 1-to-1 hands-on guidance in debugging code and understanding programming fundamentals, such as variables, loops, functions, arrays, level design, and game mechanics (e.g., collisions, projectiles, etc.).
+For over a year, I worked as a Coding Instructor at Code Ninjas. I taught game development, coding, and programming concepts to elementary, middle school, and high school students in Microsoft MakeCode Arcade (block-based and JavaScript) and Unity (C#). I provided 1-to-1 hands-on guidance/teaching to students who are struggling in debugging code or understanding programming fundamentals, such as variables, loops, functions, arrays, level design, and game mechanics (e.g., collisions, projectiles, etc.). I customized teaching methods to accommodate diverse learning needs and exceptionalities, including neurodiverse and advanced learners.
+
+Through the Code Ninjas Portal, I monitored students' progress in the colour belt curriculum and assess their "belt-up" projects. When assessing students' projects, I evaluated their final product (i.e., game) using the Code Ninjas' provided guidelines and minimum requirements to ensure students' project meets the belt-level expectations. After determining the pass/fail assessment, I wrote positive comments about the projects, explained how they earned the score, and highlighted something to improve on.
+
+I constantly modified my teaching approach to ensure students of diverse learning and academic levels can understand the programming concepts before moving to the next belt colour. I took a teacher centered approach by describing concepts in different ways and providing visual examples. I also often took a student-centered approach by asking questions leading to the answer for students who are more advanced in coding. 
+
+Some students become stressed and frustrated when they cannot solve a coding problem or encounter a bug in their code. In response, I calmed the students down by having them take deep breaths, and I reassured them that it is alright if they fail and encouraged them to attempt the challenge again in a different approach through my guidance. If they remain stressed or frustrated, I divert their focus to low-stimulation brain activities, such as building with LEGO, as a short break before having them reattempt the problem. 
+
+Overall, my experiences at Code Ninjas taught me to be an effective and empathic educator.

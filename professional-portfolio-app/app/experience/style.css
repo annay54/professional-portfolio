@@ -1,14 +1,27 @@
 @import "tailwindcss";
 
 @theme {
-  --animate-fadein: fadein 0.3s ease-out forwards;
+  --animate-fade-in: fadein 0.6s ease-out forwards;
+  --animate-fade-in-out: fadeinout 5s linear forwards;
 
   @keyframes fadein {
     0% {
       opacity: 0;
     }
-    100 % {
+    100t% {
       opacity: 100;
+    }
+  }
+
+  @keyframes fadeinout {
+    0% {
+      opacity: 0;
+    }
+    15%, 85% {
+      opacity: 100;
+    }
+    100% {
+      opacity: 0;
     }
   }
 }

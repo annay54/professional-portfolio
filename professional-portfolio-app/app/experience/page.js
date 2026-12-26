@@ -8,21 +8,48 @@ export default function Experience() {
   const [popUpIndex, setPopUpIndex] = React.useState(0)
   const [closePopUp, setClosePopUp] = React.useState(true)
   const [currImg, setCurrImg] = React.useState(0)
+  const [firstOpenPopUp, setFirstOpenPopUp] = React.useState(false)
+  const [imgDescList, setImgDescList] = React.useState([])
 
   const timeline = ["Coding Instructor", "Lead Summer Camp Instructor", "FIRST LEGO Robotics Coach", 
     "BEd Practicum Block 1", "BEd Practicum Block 2", "Student Experiential Education Placement @ Innovation Hub", 
     "Japan International Alternative Placement", "BEd Practicum Block 3", "BEd Practicum Block 4"
   ]
   // list containing the total number of image files for books 1 - 9 in the public folder
-  const totalBookImgs = [0, 12, 13, 0, 0, 0, 0, 0, 0]
-
-  const getTextFile = async (filepath) => {
-    const res = await fetch(`./experience-text/${filepath}`);
-    if (!res.ok) {
-      console.log("error, didn't work")
-    }
-    return res.text();
-  }
+  const totalBookImgs = [0, 12, 14, 0, 0, 0, 0, 0, 0]
+  const book2ImgDesc = [
+    "[HTML & CSS Web Development camp] A student creating a fan website about Minecraft for their final project.",
+    "[AI Coding & Machine Learning camp] A student training a model to recognize specific hand position by taking pictures of their hand and inputting it into Google's Teachable Machine. Once the student finished training the model and exported the model, they imported it to a Scratch game project to control the player's movement based on their hand's position.",
+    "[JR Coding & Circuits camp] A student learning how to code with a Microbit. They created a coding program that displayed a smiley face on the Microbit when a button was pressed.",
+    '[JR LEGO Robotics & Coding camp] A student following steps on how to create a LEGO cable car using the LEGO SPIKE Essential kit. After they finished building it, they added code to the LEGO hub, allowing the "cable car" to move left to right on the "cable" in a repeated loop or forever loop.',
+    "[JR Coding & Circuits camp; Part 1] A student learning what is inside a computer, the role of each component in a computer, and connecting it to circuits. After the mini lessons on the components of a computer, students created paper computer with the components of the computer labelled.",
+    "[JR Coding & Circuits camp; Part 2] Continuation of the previous picture of a student's paper computer with the components of the computer labelled.",
+    "A student's Code Ninjas drawing to express his feelings and experience at the end of the weekly camp session.",
+    "[3D Modeling Basics camp] I printed an aircraft, which was one of a student's 3D design that they created for their final project using a Original Prusa i3 3D printer. To prevent students from getting injured or burned as the 3D printer was operating, I warned the students on the danger with the printer, instructed them to keep a certain distance without touching the printer, operated the 3D printer and removed the aircraft from the plate of the 3D printer. ",
+    "[3D Modeling Basics camp] A student comparing their aircraft with its corresponding 3D model. The student created their 3D model of the aircraft using the knowledge and tools learned from previous lessons on 3D modelling in Tinkercad.",
+    "[3D Modeling Advanced camp] I printed a student's 3D model of a moveable figurine, in which they created for their final project. The student created a 3D figurine of their favourite character using their knowledge on moveable 3D design. Through the process of trial and error, they repeatedly modified the movable part after I printed the moveable part as a testing prototype. After a few test prints, the student was able to successfully create a moveable figurine 3D model.",
+    "[Roblox World Building camp] A student following along the code in the lesson on how to create a interactable door in Roblox Studio for their secret hideout world in Roblox. They customized their code to add their own unique door opening and closing sounds and animations.",
+    "[Roblox World Building camp] A student conducting a live demo of playtesting their Roblox game and showcasing how to open the door to their secret hideout."
+  ]
+  const book3ImgDesc = [
+    "Using a wireframe of the table containing diagrams of the missions, the team grouped the missions by the type of action that is needed to complete those missions (such as lifting, pressing, or moving). Then, they planned the path of the robot as it completes the missions (i.e., highlighted by the red ink), while prioritizing on completing missions with the most points (i.e., see the numbers beside the red lines/arrows) in the shortest path (i.e., see the pencil lines drawn around the missions). They brainstormed and designed the different robot arms and components necessary to complete the different types of missions; one robot arm to complete a task involving lifting, another to press on an object, and a component that allowed the robot to easily push an object.",
+    "After planning and designing the robot and its components, the team started building their initial round of robot base and robot components. As a starting point, they followed the instructions to make a robot base build in an online resource. Through trial and error, they modified their robot base and component builds to consistently complete the missions in their robot runs. ",
+    "After building their robot base and components, they started coding their robot run, testing their code by running the code, and observing the robot interacting with the objects/missions on the table. Through a repeating cycle of trial and error, they modified their code and robot base/component builds to consistently complete the missions in their robot runs. Under my guidance, they considered different factors in their robot runs when modifying their code or robot build, such as the position or angle of the robot before running the code and potential objects that can become obstacles in the robot's path.",
+    "A short video showcased the team running their code to successfully complete a mission in the earlier stages of the robot run. In this robot run, the robot requires a component and motor that is able to lift and move the object back to the \"home\" area. Although this robot run was successful, they made some modifications to the code and robot build to ensure the robot consistently completes the mission on every robot run.",
+    "The result of a student's research and idea for solution to the poor drainage problem (caused by climate change) in archaeological sites. Their solution was to add gravel trenches path around the site and shelter to redirect water to a different location, creating a proper drainage system as well as a safe walking path for archaeologists.",
+    "A student wrote their research on the pros and cons of using shelters in archaeological sites. In addition, they also listed ideas of materials and features for the shelters.",
+    "A student considered the location of an archaeological site in relation to the chosen problem. They suggested designing the shelter around the site such that it is partially drilled underground to combat against cases when the site is surrounded or near a large body of water.",
+    "A showcase of each team member's research and ideas. I gathered and organized all of the team's research and ideas and the team worked together to decide what is their final solution to their chosen problem.",
+    "The team started assembling and creating their innovation project Bristol board. They first planned the design and arrangement of the information. After I printed the necessary documents for the Bristol board, they divided the remaining work: cutting up the paper, creating designs or decorations for the board, gluing the papers onto the board, etc. I supervised them to ensure everyone was working safely, such as using scissors in a safe manner.",
+    "In the practice tournament with other Code Ninjas teams, our team was split into 3 smaller teams to ensure everyone have practice doing a robot run in a mock tournament round. This gave the team an understanding of what a real tournament round looks like with match reps and judges. The team was able to practice and prepare for the qualifying tournament by testing different strategies, adapting to unexpected conditions, and building confidence before the real tournament. When the practice round didn't went well, I asked the team to reflect on it: what went wrong and what can they do to fix it? (e.g., changing the starting position of the robot). Even thought this was a practice tournament, the team felt stressed and nervous. So, I encourage them and set my expectation: prioritize on having fun and gaining new experiences; it is okay if it doesn't go well.",
+    "Another picture of the team in a practice round with another Code Ninjas team. The team members worked together to connect the robot components to the robot base and position the robot in its correct, precise starting location under a set time constraint.",
+    "A screenshot of the team's schedule for the qualifying tournament. In the beginning of the qualifying tournament, our team did a practice robot game round and presented the innovation project to the judges. Then, the team completed four official robot game rounds. Although they didn't not win the tournament, they were happy to be placed 16th out of 28 teams.",
+    "A picture of the team setting up their robot in preparation for their first robot game round in the qualifying tournament. The team was split into teams of four with some members in either side of the table.",
+    "Another picture of the team setting up their robot in preparation for their second robot game round in the qualifying tournament. We did a different rotation of the group doing the robot game round to ensure everyone gets a turn participating in robot game rounds. We had two members on each side of the table so they can work together to attach the robot components on the robot base and position the robot quickly during the robot run.",
+  ]
+  const book4ImgDesc = [
+    "",
+  ]
 
   useEffect(() => {
     getTextFile(`book${popUpIndex + 1}.txt`).then((res) => {
@@ -31,26 +58,36 @@ export default function Experience() {
     console.log("reload content")
   }, [popUpIndex]);
 
+  async function getTextFile(filepath) {
+    const res = await fetch(`./experience-text/${filepath}`);
+    if (!res.ok) {
+      console.log("error, didn't work")
+    }
+    return res.text();
+  }
+
   function handleLeftClick() {
     if (currImg === 0) return;
     console.log(currImg - 1)
     setCurrImg(currImg - 1)
+    setFirstOpenPopUp(false)
   }
 
   function handleRightClick() {
     if (currImg === totalBookImgs[popUpIndex] - 1) return;
     console.log(currImg + 1)
     setCurrImg(currImg + 1)
+    setFirstOpenPopUp(false)
   }
 
-  const Carousel = ({ imgs, descriptions }) => (
+  const Carousel = () => (
     <>
     {totalBookImgs[popUpIndex] > 0 && (
       <div className="w-full h-fit my-3 flex justify-center items-center">
         <span className={`material-symbols-outlined text-[#2f544b] ${currImg === 0 ? "cursor-not-allowed" : "cursor-pointer hover:text-amber-50"}`} onClick={() => handleLeftClick()}>chevron_left</span>
         <div className="w-3/4 h-fit flex flex-col gap-2 items-center">
-          <img width={400} height={100} src={`./book${popUpIndex + 1}-imgs/${currImg}.jpg`} className=""/>
-          <p className="w-3/4 !text-base">book 2hgfghfghfghfgvbn mnbnvhgsdf sdf sdfsdsjhdbfjs dhjds fjsdhf jsdhfgsjdh gfjsd fgsdjgfsdjh fftgdgf jhggjhg jhgjgjg</p>
+          <img width={400} height={250} src={`./book${popUpIndex + 1}-imgs/${currImg}.jpg`} className=""/>
+          <p className="w-full !text-base">{imgDescList[currImg]}</p>
         </div>
         <span className={`material-symbols-outlined text-[#2f544b] ${currImg === totalBookImgs[popUpIndex] - 1 ? "cursor-not-allowed" : "cursor-pointer hover:text-amber-50"}`} onClick={() => handleRightClick()}>chevron_right</span>
       </div>
@@ -60,7 +97,7 @@ export default function Experience() {
   const PopUp = ({ index }) => (
     <>
     {!closePopUp && (
-      <div className={`bg-[#4f8276] text-amber-50 border-[#2f544b] border-2 w-3/4  lg:w-1/2 h-2/3 absolute z-2 flex flex-row-reverse items-start p-5 rounded-md ${closePopUp ? "" : "animate-fade-in"}`}>
+      <div className={`bg-[#4f8276] text-amber-50 border-[#2f544b] border-2 w-3/4  lg:w-1/2 h-2/3 absolute z-2 flex flex-row-reverse items-start p-5 rounded-md ${!closePopUp && firstOpenPopUp ? "animate-fade-in" : ""}`}>
         <span className="material-symbols-outlined w-fit h-fit cursor-pointer text-[#2f544b] hover:text-amber-50" onClick={() => setClosePopUp(true)}>close</span>
         <div className="w-full h-full">
           {/* Content */}
@@ -93,6 +130,10 @@ export default function Experience() {
                 setPopUpIndex(index);
                 setClosePopUp(false);
                 setCurrImg(0);
+                setFirstOpenPopUp(true)
+                if (index === 1) setImgDescList(book2ImgDesc)
+                else if (index === 2) setImgDescList(book3ImgDesc)
+                else if (index === 3) setImgDescList(book4ImgDesc)
               }}
             />
           </div>

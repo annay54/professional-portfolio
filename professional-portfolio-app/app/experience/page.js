@@ -83,13 +83,13 @@ export default function Experience() {
   const Carousel = () => (
     <>
     {totalBookImgs[popUpIndex] > 0 && (
-      <div className="w-full h-fit my-3 flex justify-center items-center">
-        <span className={`material-symbols-outlined text-[#2f544b] ${currImg === 0 ? "cursor-not-allowed" : "cursor-pointer hover:text-amber-50"}`} onClick={() => handleLeftClick()}>chevron_left</span>
-        <div className="w-3/4 h-fit flex flex-col gap-2 items-center">
+      <div className="w-full h-fit my-3 flex flex-col gap-2 items-center">
+        <div className="w-3/4 h-fit flex gap-2 justify-center items-center">
+          <span className={`material-symbols-outlined text-[#2f544b] ${currImg === 0 ? "cursor-not-allowed" : "cursor-pointer hover:text-amber-50"}`} onClick={() => handleLeftClick()}>chevron_left</span>
           <img width={400} height={250} src={`./book${popUpIndex + 1}-imgs/${currImg}.jpg`} className=""/>
-          <p className="w-full !text-base">{imgDescList[currImg]}</p>
+          <span className={`material-symbols-outlined text-[#2f544b] ${currImg === totalBookImgs[popUpIndex] - 1 ? "cursor-not-allowed" : "cursor-pointer hover:text-amber-50"}`} onClick={() => handleRightClick()}>chevron_right</span>
         </div>
-        <span className={`material-symbols-outlined text-[#2f544b] ${currImg === totalBookImgs[popUpIndex] - 1 ? "cursor-not-allowed" : "cursor-pointer hover:text-amber-50"}`} onClick={() => handleRightClick()}>chevron_right</span>
+        <p className="w-6/7 !text-base">{imgDescList[currImg]}</p>
       </div>
     )}</>
   );
@@ -97,7 +97,7 @@ export default function Experience() {
   const PopUp = ({ index }) => (
     <>
     {!closePopUp && (
-      <div className={`bg-[#4f8276] text-amber-50 border-[#2f544b] border-2 w-3/4  lg:w-1/2 h-2/3 absolute z-2 flex flex-row-reverse items-start p-5 rounded-md ${!closePopUp && firstOpenPopUp ? "animate-fade-in" : ""}`}>
+      <div className={`bg-[#4f8276] text-amber-50 border-[#2f544b] border-2 w-3/4 lg:w-1/2 h-6/7 absolute z-2 flex flex-row-reverse items-start p-5 rounded-md ${!closePopUp && firstOpenPopUp ? "animate-fade-in" : ""}`}>
         <span className="material-symbols-outlined w-fit h-fit cursor-pointer text-[#2f544b] hover:text-amber-50" onClick={() => setClosePopUp(true)}>close</span>
         <div className="w-full h-full">
           {/* Content */}

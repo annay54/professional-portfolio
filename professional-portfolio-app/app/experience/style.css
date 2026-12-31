@@ -50,7 +50,7 @@
   z-index: 1;
   bottom: 100%;
   left: 50%;
-  margin-left: -65px; /* Use half of the width (130/2 = 65), to center the tooltip */
+  margin-left: -85px; /* Use half of the width (170/2 = 85), to center the tooltip */
   opacity: 0;
   transition: opacity 0.3s;
 }

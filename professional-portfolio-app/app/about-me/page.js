@@ -27,29 +27,29 @@ export default function AboutMe() {
     }, []);
 
     return (
-      <div style={{ backgroundColor: noteColour }} className="w-fit h-fit p-5">
+      <div style={{ backgroundColor: noteColour, boxShadow: "0 10px 10px -2px #734b1d" }} className="w-fit h-fit p-5">
         {type === "title" && (
           <div className="w-full h-full relative">
-            <div style={{ backgroundColor: pinHexCode[pinRandom] }} className="w-6 h-6 absolute bottom-full left-1/2 -ml-3 mb-1 self-center rounded-4xl"></div>
+            <div style={{ backgroundColor: pinHexCode[pinRandom], boxShadow: "0 8px 6px -4px gray" }} className="w-6 h-6 absolute bottom-full left-1/2 -ml-3 mb-1 self-center rounded-4xl"></div>
             <h2>{content}</h2>
           </div>
         )}
         {type === "subtitle" && (
           <div className="w-full h-full relative">
-            <div style={{ backgroundColor: pinHexCode[pinRandom] }} className="w-6 h-6 absolute bottom-full left-1/2 -ml-3 mb-1 self-center rounded-4xl"></div>
+            <div style={{ backgroundColor: pinHexCode[pinRandom], boxShadow: "0 8px 6px -4px gray" }} className="w-6 h-6 absolute bottom-full left-1/2 -ml-3 mb-1 self-center rounded-4xl"></div>
             <h3>{content}</h3>
           </div>
         )}
         {type === "subtitle2" && (
           <div className="w-full h-full relative">
-            <div style={{ backgroundColor: pinHexCode[pinRandom] }} className="w-6 h-6 absolute bottom-full left-1/2 -ml-3 mb-1 self-center rounded-4xl"></div>
+            <div style={{ backgroundColor: pinHexCode[pinRandom], boxShadow: "0 8px 6px -4px gray" }} className="w-6 h-6 absolute bottom-full left-1/2 -ml-3 mb-1 self-center rounded-4xl"></div>
             <h3 className="!text-[1.2rem]">{content}</h3>
           </div>
         )}
         {type === "paragraph" && (
           <div className="w-full h-full relative">
-            <div style={{ backgroundColor: pinHexCode[pinRandom] }} className="w-6 h-6 absolute bottom-full left-0 -ml-3 mb-1 self-center rounded-4xl"></div>
-            <div style={{ backgroundColor: pinHexCode[pinRandom] }} className="w-6 h-6 absolute bottom-full left-full -ml-3 mb-1 self-center rounded-4xl"></div>
+            <div style={{ backgroundColor: pinHexCode[pinRandom], boxShadow: "0 8px 6px -4px gray" }} className="w-6 h-6 absolute bottom-full left-0 -ml-3 mb-1 self-center rounded-4xl"></div>
+            <div style={{ backgroundColor: pinHexCode[pinRandom], boxShadow: "0 8px 6px -4px gray" }} className="w-6 h-6 absolute bottom-full left-full -ml-3 mb-1 self-center rounded-4xl"></div>
             <p>{content}</p>
           </div>
         )}
@@ -87,13 +87,14 @@ export default function AboutMe() {
         <div className="w-full h-fit flex flex-col md:flex-row my-10 gap-10 justify-between">
           <div className="flex flex-col w-full md:w-1/2 h-fit items-center gap-5">
             <Note type={"subtitle"} content={"As a Person?"}></Note>
-            <Note type={"paragraph"} content={"Unlike some teacher candidates who have always wanted to be a teacher, the thought of being a teacher as a profession has never crossed my younger self’s mind. However, I have always enjoyed teaching children and sharing my knowledge."}></Note>
+            <Note type={"paragraph"} content={"Unlike those who have always wanted to be a teacher, the thought of being a teacher as a profession has never crossed my younger self’s mind. However, I have always enjoyed teaching children and sharing my knowledge."}></Note>
             <Note type={"paragraph"} content={"Since high school, I have always been interested in coding so I decided to pursue computer science as my undergraduate program and career. However, after I graduated with my undergraduate degree, I felt out of place compared to my fellow peers who were graduating alongside me, like a small fish in a big pond."}></Note>
             <Note type={"paragraph"} content={"I had my first teaching experience at Code Ninjas as a Coding Instructor. Through my time at Code Ninjas, I found teaching children coding fun, which helped me re-discover my old passion for coding as well as opening a new door to teaching. I started taking many other teaching opportunities at Code Ninjas, such as a Lead Summer Camp Instructor and Robotics Coach. These experiences gave me an insight into what it means to be a teacher and the impact an educator can have on students."}></Note>
             <Note type={"paragraph"} content={"During my time working with children in Code Ninjas, I have seen students’ dependence on AI and the growing problem with students using AI long term. As a computer science graduate, I am aware of today's era of technology and information, as well as technology becoming a foundational tool for education. However, due to the unrestricted access of technology and AI, it is important to use such technology safely, responsibly, and ethically. Thus, my passion evolved into empowering children with the knowledge and essential life skills necessary in a technology-driven world, such as problem solving, logic, creativity, leadership, and collaboration. "}></Note>
           </div>
           <div className="flex flex-col w-full md:w-1/2 h-fit items-center gap-5">
             <Note type={"subtitle"} content={"As an Educator?"}></Note>
+            <Note type={"paragraph"} content={"As an emerging educator, I am still developing and exploring my identity as an educator. But from my past teaching experiences, I believe an ideal educator should be empathetic, determined, patient, and adaptable. My belief of an ideal teacher is what shaped my educator identity throughout my practicum blocks and other teaching experiences."}></Note>
             <Note type={"subtitle2"} content={"Empathetic"}></Note>
             <Note type={"paragraph"} content={"It is important to me to actively listen to and respond to the inquiries, thoughts, experiences, and challenges of each student, no matter the significance. Even listening and acknowledging a student sharing an exciting event that occurred on the weekend will brighten up the student’s day. I understand that students can come from a variety of diverse backgrounds, situations, or circumstances. I empathize with students regardless of their background because I strive to create an environment where students feel safe (physically and emotionally), belonging, and supported."}></Note>
             <Note type={"subtitle2"} content={"Determined"}></Note>

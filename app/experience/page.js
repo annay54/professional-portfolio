@@ -154,7 +154,7 @@ export default function Experience() {
 
   return (
     // minimum height for nav bar is 3.5rem based on tailwind css 'min-h-14'
-    <div style={{ backgroundImage: portfoliourl + 'pink-striped-wallpaper.png' }} className="w-screen h-[calc(100svh-3.5rem)] flex justify-center items-center">
+    <div style={{ backgroundImage: `url(${portfoliourl}/pink-striped-wallpaper.png')` }} className="w-screen h-[calc(100svh-3.5rem)] flex justify-center items-center">
       {/* CSS link to Google font icon for close icon in PopUp component */}
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
       
@@ -166,7 +166,7 @@ export default function Experience() {
         {timeline.map((experience, index) => (
           <div key={index} className={`${index === 0 || index === 8 ? "book-end" : ""} tooltip`}>
             <span className="tooltiptext">{experience}</span>
-            <img src={`/book${index + 1}.png`} width={80} height={200} className="w-[100%] h-[100%]"
+            <img src={`${portfoliourl}/book${index + 1}.png`} width={80} height={200} className="w-[100%] h-[100%]"
               onClick={() => {
                 setPopUpIndex(index);
                 setClosePopUp(false);

@@ -2,6 +2,7 @@
 
 import React, { useEffect } from "react";
 import "./style.css";
+import { portfoliourl } from "../portfoliourl";
 
 export default function Experience() {
   const [popUpContent, setPopUpContent] = React.useState("")
@@ -153,7 +154,7 @@ export default function Experience() {
 
   return (
     // minimum height for nav bar is 3.5rem based on tailwind css 'min-h-14'
-    <div className="w-screen h-[calc(100svh-3.5rem)] bg-[url('/pink-striped-wallpaper.png')] flex justify-center items-center">
+    <div style={{ backgroundImage: portfoliourl + 'pink-striped-wallpaper.png' }} className="w-screen h-[calc(100svh-3.5rem)] flex justify-center items-center">
       {/* CSS link to Google font icon for close icon in PopUp component */}
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
       

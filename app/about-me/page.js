@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { portfoliourl } from "../portfoliourl";
 
 export default function AboutMe() {
   const noteHexCode = ["#ffd6a5", "#fdffb6", "#caffbf", "#9bf6ff", "#a0c4ff", "#bdb2ff", "#ffc6ff"]
@@ -81,8 +82,8 @@ export default function AboutMe() {
   // );
 
   return (
-    <div className="w-screen h-fit bg-[url('/pink-striped-wallpaper.png')] flex justify-center py-10">
-      <div className="w-11/12 min-h-screen bg-amber-50 p-10 bg-[url('/bulletin-board.png')] bg-cover bg-center bg-fixed border-[#fcc07e] border-20">
+    <div style={{ backgroundImage: `url('${portfoliourl}/pink-striped-wallpaper.png')` }} className="w-screen h-fit flex justify-center py-10">
+      <div style={{ backgroundImage: `url('${portfoliourl}/bulletin-board.png')` }} className="w-11/12 min-h-screen bg-amber-50 p-10 bg-cover bg-center bg-fixed border-[#fcc07e] border-20">
         <Note type={"title"} content={"Who Am I..."}></Note>
         <div className="w-full h-fit flex flex-col md:flex-row my-10 gap-10 justify-between">
           <div className="flex flex-col w-full md:w-1/2 h-fit items-center gap-5">

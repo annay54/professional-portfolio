@@ -120,7 +120,7 @@ export default function Experience() {
       <div className="w-full h-fit my-5 flex flex-col gap-2 items-center">
         <div className="w-3/4 h-fit flex gap-2 justify-center items-center">
           <span className={`material-symbols-outlined text-[#2f544b] ${currImg === 0 ? "cursor-not-allowed" : "cursor-pointer hover:text-amber-50"}`} onClick={() => handleLeftClick()}>chevron_left</span>
-          <img width={400} height={250} src={`./book${popUpIndex + 1}-imgs/${currImg}.jpg`} className="max-h-[420px] w-auto" onError={(error) => { handleImgError(error.target) }}/>
+          <img width={400} height={250} src={`${portfoliourl}/book${popUpIndex + 1}-imgs/${currImg}.jpg`} className="max-h-[420px] w-auto" onError={(error) => { handleImgError(error.target) }}/>
           <video id="video" autoPlay loop muted width="300" height="300" className="max-h-[420px] w-auto" onError={(error) => { handleVideoError(error.target) }}>
             <source src={`./book${popUpIndex + 1}-imgs/${currImg}.mp4`} type="video/mp4"/>
           </video>
@@ -154,7 +154,7 @@ export default function Experience() {
 
   return (
     // minimum height for nav bar is 3.5rem based on tailwind css 'min-h-14'
-    <div style={{ backgroundImage: `url(${portfoliourl}/pink-striped-wallpaper.png')` }} className="w-screen h-[calc(100svh-3.5rem)] flex justify-center items-center">
+    <div style={{ backgroundImage: `url('${portfoliourl}/pink-striped-wallpaper.png')` }} className="w-screen h-[calc(100svh-3.5rem)] flex justify-center items-center">
       {/* CSS link to Google font icon for close icon in PopUp component */}
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
       
@@ -162,7 +162,7 @@ export default function Experience() {
         <p>Click on a book for more details on my experience</p>
       </div>
       <PopUp index={popUpIndex}></PopUp>
-      <div className="self-center w-[1000px] h-[400px] mt-20 pb-20 px-40 bg-cover bg-bottom bg-no-repeat bg-[url(/shelf.png)] flex flex-nowrap">
+      <div style={{ backgroundImage: `url('${portfoliourl}/shelf.png')` }} className="self-center w-[1000px] h-[400px] mt-20 pb-20 px-40 bg-cover bg-bottom bg-no-repeat flex flex-nowrap">
         {timeline.map((experience, index) => (
           <div key={index} className={`${index === 0 || index === 8 ? "book-end" : ""} tooltip`}>
             <span className="tooltiptext">{experience}</span>

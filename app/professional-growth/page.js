@@ -1,9 +1,10 @@
+import { portfoliourl } from "../portfoliourl";
 
 export default function ProfessionalGrowth() {
   const Photo = ({ picture, title, description }) => (
     <div className="w-6/7 lg:w-3/5 h-fit bg-white border-black border-1 px-10 py-5 relative flex flex-col gap-3 items-center">
       <div className="w-40 h-10 bg-[#F2AA72] absolute bottom-full -mb-5"></div>
-      <img width={100} height={100} src="/book1.png"/>
+      <img width={100} height={100} src={`${portfoliourl}/book1.png`}/>
       <h3 className="!text-[1.2rem] !font-bold">Artifact: {title}</h3>
       <p>{description}</p>
     </div>
@@ -20,7 +21,7 @@ export default function ProfessionalGrowth() {
   );
 
   return (
-    <div className="w-full min-h-screen bg-[url('/line-paper.png')] bg-contain flex flex-col">
+    <div style={{ backgroundImage: `url('${portfoliourl}/line-paper.png')` }} className="w-full min-h-screen bg-contain flex flex-col">
       <div className="w-full h-fit pt-20 flex flex-col items-center lg:items-start">
         <div className="w-6/7 lg:w-3/5 h-fit lg:mx-20">
           <Text position={"left"} colour={"#F1C8C2"} title={"Commitment to Students and Student Learning"} paragraph={"sdfkljsdkmvnb asdn askdla"}></Text>

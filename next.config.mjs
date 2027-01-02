@@ -4,6 +4,7 @@ const nextConfig = {
   output: 'export',
   cacheComponents: false,
   partialPrefetching: false,
+  basePath: '/professional-portfolio',
   turbopack: {
     rules: {
       "*.css": {
